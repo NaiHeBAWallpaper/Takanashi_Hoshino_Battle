@@ -1,3 +1,5 @@
+![Takanashi Hoshino (Battle) wallpaper preview](assets/loading.jpg)
+
 # Takanashi Hoshino (Battle)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
